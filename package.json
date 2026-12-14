@@ -1,0 +1,39 @@
+{
+  "name": "kimon",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API for board game site",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nanoid": "^5.1.7",
+    "pg": "^8.23.1",
+    "pg-hstore": "^2.3.4",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "swagger-jsdoc": "^6.2.8"
+  },
+  "author": {
+    "name": "RitualDerVerurteilung",
+    "email": "8dragonblade8@gmail.com",
+    "url": "https://github.com/RitualDerVerurteilung"
+  },
+  "contributors": [
+    {
+      "name": "bruhelp",
+      "url": "https://github.com/bruhelp"
+    }
+  ],
+  "license": "MIT"
+}
